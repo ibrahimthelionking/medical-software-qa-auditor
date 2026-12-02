@@ -1,4 +1,3 @@
-
 # 🏥 Medical Software QA & Security Auditor
 
 An advanced AI multi-agent system that acts as a Quality Assurance board for medical software.
